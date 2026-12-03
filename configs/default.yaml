@@ -1,0 +1,56 @@
+project:
+  name: "AutoGuard-AD: Vehicle Assembly Line Defect Detection"
+  seed: 42
+  device: "auto" # auto | cpu | cuda | mps
+
+data:
+  root_dir: "data/mvtec_ad"
+  categories:
+    - "cable"
+    - "screw"
+    - "metal_nut"
+  image_size: 128
+  batch_size: 16
+  num_workers: 0
+  val_split: 0.15
+
+model:
+  # Supported: convae, padim, patchcore, hybrid
+  name: "hybrid"
+  backbone: "multiscale_cnn" # multiscale_cnn | resnet18 | wide_resnet50_2 (if torchvision installed)
+  feature_dim: 96
+  latent_dim: 64
+  # ConvAE training
+  epochs: 25
+  lr: 0.0015
+  weight_decay: 0.0001
+  ssim_weight: 0.5
+  # PaDiM
+  padim_reduced_dim: 48
+  padim_regularization: 0.01
+  # PatchCore
+  patchcore_coreset_ratio: 0.20
+  patchcore_num_neighbors: 3
+  patchcore_patch_size: 3
+  # Hybrid ensemble weights (must be >= 0; normalized internally)
+  hybrid_weights:
+    convae: 0.35
+    padim: 0.30
+    patchcore: 0.35
+  # Post-processing
+  anomaly_map_sigma: 2.0
+
+evaluation:
+  benchmark_models:
+    - "convae"
+    - "padim"
+    - "patchcore"
+    - "hybrid"
+  pro_fpr_limit: 0.30
+  num_thresholds: 100
+
+artifacts:
+  checkpoints_dir: "artifacts/checkpoints"
+  reports_dir: "artifacts/reports"
+  figures_dir: "artifacts/figures"
+  predictions_dir: "artifacts/predictions"

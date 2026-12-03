@@ -1,0 +1,170 @@
+[
+  {
+    "category": "cable",
+    "model": "convae",
+    "train_seconds": 10.68,
+    "calibrated_threshold": 0.8613,
+    "checkpoint": "artifacts/checkpoints/cable_convae.pt",
+    "stats": {
+      "train_loss_final": 0.2310829197659212
+    }
+  },
+  {
+    "category": "cable",
+    "model": "padim",
+    "train_seconds": 4.97,
+    "calibrated_threshold": 18.3447,
+    "checkpoint": "artifacts/checkpoints/cable_padim.pt",
+    "stats": {
+      "num_patches": 1024,
+      "feature_dim": 48,
+      "pretrain_loss_final": 0.48936544095768647
+    }
+  },
+  {
+    "category": "cable",
+    "model": "patchcore",
+    "train_seconds": 15.19,
+    "calibrated_threshold": 2.8801,
+    "checkpoint": "artifacts/checkpoints/cable_patchcore.pt",
+    "stats": {
+      "total_train_patches": 34816,
+      "coreset_patches": 6963,
+      "pretrain_loss_final": 0.5217072700752932
+    }
+  },
+  {
+    "category": "cable",
+    "model": "hybrid",
+    "train_seconds": 29.35,
+    "calibrated_threshold": 2.3741,
+    "checkpoint": "artifacts/checkpoints/cable_hybrid.pt",
+    "stats": {
+      "convae": {
+        "train_loss_final": 0.2308842171640957
+      },
+      "padim": {
+        "num_patches": 1024,
+        "feature_dim": 48,
+        "pretrain_loss_final": 0.5211544142049902
+      },
+      "patchcore": {
+        "total_train_patches": 34816,
+        "coreset_patches": 6963,
+        "pretrain_loss_final": 0.48613010785158944
+      }
+    }
+  },
+  {
+    "category": "screw",
+    "model": "convae",
+    "train_seconds": 9.97,
+    "calibrated_threshold": 0.6207,
+    "checkpoint": "artifacts/checkpoints/screw_convae.pt",
+    "stats": {
+      "train_loss_final": 0.13504486574846156
+    }
+  },
+  {
+    "category": "screw",
+    "model": "padim",
+    "train_seconds": 4.4,
+    "calibrated_threshold": 19.9824,
+    "checkpoint": "artifacts/checkpoints/screw_padim.pt",
+    "stats": {
+      "num_patches": 1024,
+      "feature_dim": 48,
+      "pretrain_loss_final": 0.913449368056129
+    }
+  },
+  {
+    "category": "screw",
+    "model": "patchcore",
+    "train_seconds": 14.45,
+    "calibrated_threshold": 3.07,
+    "checkpoint": "artifacts/checkpoints/screw_patchcore.pt",
+    "stats": {
+      "total_train_patches": 34816,
+      "coreset_patches": 6963,
+      "pretrain_loss_final": 0.4253060326856725
+    }
+  },
+  {
+    "category": "screw",
+    "model": "hybrid",
+    "train_seconds": 28.97,
+    "calibrated_threshold": 1.61,
+    "checkpoint": "artifacts/checkpoints/screw_hybrid.pt",
+    "stats": {
+      "convae": {
+        "train_loss_final": 0.1497375263887293
+      },
+      "padim": {
+        "num_patches": 1024,
+        "feature_dim": 48,
+        "pretrain_loss_final": 0.5216215673614951
+      },
+      "patchcore": {
+        "total_train_patches": 34816,
+        "coreset_patches": 6963,
+        "pretrain_loss_final": 0.5146571362719816
+      }
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "convae",
+    "train_seconds": 9.78,
+    "calibrated_threshold": 0.5112,
+    "checkpoint": "artifacts/checkpoints/metal_nut_convae.pt",
+    "stats": {
+      "train_loss_final": 0.1554822737679762
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "padim",
+    "train_seconds": 4.33,
+    "calibrated_threshold": 12.6286,
+    "checkpoint": "artifacts/checkpoints/metal_nut_padim.pt",
+    "stats": {
+      "num_patches": 1024,
+      "feature_dim": 48,
+      "pretrain_loss_final": 0.20925700401558595
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "patchcore",
+    "train_seconds": 14.4,
+    "calibrated_threshold": 2.898,
+    "checkpoint": "artifacts/checkpoints/metal_nut_patchcore.pt",
+    "stats": {
+      "total_train_patches": 34816,
+      "coreset_patches": 6963,
+      "pretrain_loss_final": 0.2382586493211634
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "hybrid",
+    "train_seconds": 28.76,
+    "calibrated_threshold": 1.8711,
+    "checkpoint": "artifacts/checkpoints/metal_nut_hybrid.pt",
+    "stats": {
+      "convae": {
+        "train_loss_final": 0.1666045267792309
+      },
+      "padim": {
+        "num_patches": 1024,
+        "feature_dim": 48,
+        "pretrain_loss_final": 0.20555631115156062
+      },
+      "patchcore": {
+        "total_train_patches": 34816,
+        "coreset_patches": 6963,
+        "pretrain_loss_final": 0.21939226371400497
+      }
+    }
+  }
+]

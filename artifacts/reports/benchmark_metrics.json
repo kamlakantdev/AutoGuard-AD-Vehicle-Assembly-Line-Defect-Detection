@@ -1,0 +1,734 @@
+[
+  {
+    "category": "cable",
+    "model": "convae",
+    "num_test": 45,
+    "latency_ms_per_image": 6.98,
+    "image_auroc": 0.5067,
+    "image_ap": 0.7217,
+    "image_opt_f1": 0.8,
+    "image_opt_threshold": 0.6932,
+    "calibrated_threshold": 0.8613,
+    "calibrated_f1": 0.0,
+    "calibrated_precision": 0.0,
+    "calibrated_recall": 0.0,
+    "optimal_precision": 0.6667,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9511,
+    "pixel_ap": 0.2384,
+    "pixel_opt_f1": 0.2779,
+    "pixel_opt_threshold": 0.7395,
+    "pro_score": 0.8112,
+    "per_defect": {
+      "bent_wire": {
+        "count": 6,
+        "auroc": 0.4333,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.773
+      },
+      "cable_swap": {
+        "count": 6,
+        "auroc": 0.9222,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.8273
+      },
+      "cut_outer_insulation": {
+        "count": 6,
+        "auroc": 0.4556,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.775
+      },
+      "missing_wire": {
+        "count": 6,
+        "auroc": 0.1333,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.7285
+      },
+      "poke_insulation": {
+        "count": 6,
+        "auroc": 0.5889,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.7825
+      }
+    }
+  },
+  {
+    "category": "cable",
+    "model": "padim",
+    "num_test": 45,
+    "latency_ms_per_image": 7.15,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 21.9536,
+    "calibrated_threshold": 18.3447,
+    "calibrated_f1": 0.9836,
+    "calibrated_precision": 0.9677,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9968,
+    "pixel_ap": 0.8804,
+    "pixel_opt_f1": 0.8099,
+    "pixel_opt_threshold": 30.7263,
+    "pro_score": 0.9786,
+    "per_defect": {
+      "bent_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 40.377
+      },
+      "cable_swap": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 86.1425
+      },
+      "cut_outer_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 30.7053
+      },
+      "missing_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 53.0732
+      },
+      "poke_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 50.3048
+      }
+    }
+  },
+  {
+    "category": "cable",
+    "model": "patchcore",
+    "num_test": 45,
+    "latency_ms_per_image": 21.56,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 4.0604,
+    "calibrated_threshold": 2.8801,
+    "calibrated_f1": 1.0,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9878,
+    "pixel_ap": 0.5702,
+    "pixel_opt_f1": 0.5181,
+    "pixel_opt_threshold": 3.8624,
+    "pro_score": 0.9418,
+    "per_defect": {
+      "bent_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 8.2998
+      },
+      "cable_swap": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 7.8282
+      },
+      "cut_outer_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 4.8478
+      },
+      "missing_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 12.224
+      },
+      "poke_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 6.8702
+      }
+    }
+  },
+  {
+    "category": "cable",
+    "model": "hybrid",
+    "num_test": 45,
+    "latency_ms_per_image": 25.05,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 4.4672,
+    "calibrated_threshold": 2.3741,
+    "calibrated_f1": 1.0,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9956,
+    "pixel_ap": 0.8409,
+    "pixel_opt_f1": 0.7782,
+    "pixel_opt_threshold": 9.0417,
+    "pro_score": 0.9664,
+    "per_defect": {
+      "bent_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 10.3059
+      },
+      "cable_swap": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 13.6394
+      },
+      "cut_outer_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 6.6378
+      },
+      "missing_wire": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 19.0599
+      },
+      "poke_insulation": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 13.2863
+      }
+    }
+  },
+  {
+    "category": "screw",
+    "model": "convae",
+    "num_test": 45,
+    "latency_ms_per_image": 6.86,
+    "image_auroc": 0.9156,
+    "image_ap": 0.959,
+    "image_opt_f1": 0.9091,
+    "image_opt_threshold": 0.558,
+    "calibrated_threshold": 0.6207,
+    "calibrated_f1": 0.6364,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 0.4667,
+    "optimal_precision": 0.8333,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        9,
+        6
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9798,
+    "pixel_ap": 0.4607,
+    "pixel_opt_f1": 0.4351,
+    "pixel_opt_threshold": 0.6402,
+    "pro_score": 0.9388,
+    "per_defect": {
+      "manipulated_front": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.6957
+      },
+      "scratch_head": {
+        "count": 6,
+        "auroc": 0.8111,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.5875
+      },
+      "scratch_neck": {
+        "count": 6,
+        "auroc": 0.8444,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.582
+      },
+      "thread_side": {
+        "count": 6,
+        "auroc": 0.9222,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.6042
+      },
+      "thread_top": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.6975
+      }
+    }
+  },
+  {
+    "category": "screw",
+    "model": "padim",
+    "num_test": 45,
+    "latency_ms_per_image": 7.45,
+    "image_auroc": 0.9978,
+    "image_ap": 0.9989,
+    "image_opt_f1": 0.9836,
+    "image_opt_threshold": 14.2021,
+    "calibrated_threshold": 19.9824,
+    "calibrated_f1": 0.8889,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 0.8,
+    "optimal_precision": 0.9677,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        14,
+        1
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9958,
+    "pixel_ap": 0.6315,
+    "pixel_opt_f1": 0.6122,
+    "pixel_opt_threshold": 22.2057,
+    "pro_score": 0.9836,
+    "per_defect": {
+      "manipulated_front": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 57.2509
+      },
+      "scratch_head": {
+        "count": 6,
+        "auroc": 0.9889,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 17.154
+      },
+      "scratch_neck": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 28.1711
+      },
+      "thread_side": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 27.1294
+      },
+      "thread_top": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 40.8865
+      }
+    }
+  },
+  {
+    "category": "screw",
+    "model": "patchcore",
+    "num_test": 45,
+    "latency_ms_per_image": 16.43,
+    "image_auroc": 0.98,
+    "image_ap": 0.9901,
+    "image_opt_f1": 0.9667,
+    "image_opt_threshold": 2.3129,
+    "calibrated_threshold": 3.07,
+    "calibrated_f1": 0.8,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 0.6667,
+    "optimal_precision": 0.9667,
+    "optimal_recall": 0.9667,
+    "confusion_matrix": [
+      [
+        14,
+        1
+      ],
+      [
+        1,
+        29
+      ]
+    ],
+    "pixel_auroc": 0.992,
+    "pixel_ap": 0.5487,
+    "pixel_opt_f1": 0.5335,
+    "pixel_opt_threshold": 4.9127,
+    "pro_score": 0.9692,
+    "per_defect": {
+      "manipulated_front": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 7.9598
+      },
+      "scratch_head": {
+        "count": 6,
+        "auroc": 0.9222,
+        "recall_at_opt_thresh": 0.8333,
+        "mean_score": 2.6348
+      },
+      "scratch_neck": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 4.0956
+      },
+      "thread_side": {
+        "count": 6,
+        "auroc": 0.9778,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 2.7816
+      },
+      "thread_top": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 10.3569
+      }
+    }
+  },
+  {
+    "category": "screw",
+    "model": "hybrid",
+    "num_test": 45,
+    "latency_ms_per_image": 25.8,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 1.3571,
+    "calibrated_threshold": 1.61,
+    "calibrated_f1": 0.9655,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 0.9333,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        30
+      ]
+    ],
+    "pixel_auroc": 0.9954,
+    "pixel_ap": 0.6482,
+    "pixel_opt_f1": 0.5627,
+    "pixel_opt_threshold": 7.859,
+    "pro_score": 0.9824,
+    "per_defect": {
+      "manipulated_front": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 11.7199
+      },
+      "scratch_head": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 2.1637
+      },
+      "scratch_neck": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 4.0445
+      },
+      "thread_side": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 3.6723
+      },
+      "thread_top": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 12.249
+      }
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "convae",
+    "num_test": 39,
+    "latency_ms_per_image": 7.2,
+    "image_auroc": 0.9806,
+    "image_ap": 0.9888,
+    "image_opt_f1": 0.9412,
+    "image_opt_threshold": 0.4825,
+    "calibrated_threshold": 0.5112,
+    "calibrated_f1": 0.9091,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 0.8333,
+    "optimal_precision": 0.8889,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        12,
+        3
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "pixel_auroc": 0.9608,
+    "pixel_ap": 0.322,
+    "pixel_opt_f1": 0.501,
+    "pixel_opt_threshold": 0.5101,
+    "pro_score": 0.8575,
+    "per_defect": {
+      "bent": {
+        "count": 6,
+        "auroc": 0.9222,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.5129
+      },
+      "color": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.6589
+      },
+      "flip": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.7471
+      },
+      "scratch": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 0.5881
+      }
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "padim",
+    "num_test": 39,
+    "latency_ms_per_image": 7.06,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 29.9617,
+    "calibrated_threshold": 12.6286,
+    "calibrated_f1": 0.9412,
+    "calibrated_precision": 0.8889,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "pixel_auroc": 0.9915,
+    "pixel_ap": 0.6307,
+    "pixel_opt_f1": 0.6097,
+    "pixel_opt_threshold": 19.8923,
+    "pro_score": 0.9719,
+    "per_defect": {
+      "bent": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 37.4232
+      },
+      "color": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 44.8748
+      },
+      "flip": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 30.5759
+      },
+      "scratch": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 37.9089
+      }
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "patchcore",
+    "num_test": 39,
+    "latency_ms_per_image": 20.62,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 4.0659,
+    "calibrated_threshold": 2.898,
+    "calibrated_f1": 1.0,
+    "calibrated_precision": 1.0,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "pixel_auroc": 0.9791,
+    "pixel_ap": 0.5085,
+    "pixel_opt_f1": 0.4766,
+    "pixel_opt_threshold": 3.1038,
+    "pro_score": 0.9277,
+    "per_defect": {
+      "bent": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 5.1142
+      },
+      "color": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 6.166
+      },
+      "flip": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 4.5042
+      },
+      "scratch": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 4.9028
+      }
+    }
+  },
+  {
+    "category": "metal_nut",
+    "model": "hybrid",
+    "num_test": 39,
+    "latency_ms_per_image": 27.86,
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "image_opt_f1": 1.0,
+    "image_opt_threshold": 7.1211,
+    "calibrated_threshold": 1.8711,
+    "calibrated_f1": 0.96,
+    "calibrated_precision": 0.9231,
+    "calibrated_recall": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "pixel_auroc": 0.9913,
+    "pixel_ap": 0.6426,
+    "pixel_opt_f1": 0.6183,
+    "pixel_opt_threshold": 7.5672,
+    "pro_score": 0.9688,
+    "per_defect": {
+      "bent": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 8.3243
+      },
+      "color": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 10.8873
+      },
+      "flip": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 8.8043
+      },
+      "scratch": {
+        "count": 6,
+        "auroc": 1.0,
+        "recall_at_opt_thresh": 1.0,
+        "mean_score": 7.4055
+      }
+    }
+  }
+]
